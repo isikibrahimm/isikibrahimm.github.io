@@ -24,7 +24,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/isikibrahimm/isikibrahimm.github.io/tree/main/labs/lab05-linked-list) |
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/isikibrahimm/isikibrahimm.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/isikibrahimm/isikibrahimm.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view]() |
+| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables |  view |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/isikibrahimm/isikibrahimm.github.io/tree/main/labs/lab09-sorting) |
 
 > Delete the rows of labs you did not do, and edit "What I built" in your own words.
